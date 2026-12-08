@@ -120,8 +120,8 @@ Through these projects, I gained practical experience in:
 
 **Muhammad Tanveer**
 
-GitHub: @libra-mtanveer316
-  
+GitHub: [@libra-mtanveer316](https://github.com/libra-mtanveer316)
+
 ---
 
-*Part of my continuous learning journey in Python development and software engineering.*
+*Part of my ongoing journey in Python development and software engineering.*
