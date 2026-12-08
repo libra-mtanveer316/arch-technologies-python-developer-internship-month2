@@ -120,9 +120,7 @@ Through these projects, I gained practical experience in:
 
 **Muhammad Tanveer**
 
-Python Developer Intern – Arch Technologies
-
-- GitHub: [@libra-mtanveer316](https://github.com/libra-mtanveer316)
+GitHub: @libra-mtanveer316
   
 ---
 
