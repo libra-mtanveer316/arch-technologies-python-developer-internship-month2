@@ -123,8 +123,7 @@ Through these projects, I gained practical experience in:
 Python Developer Intern – Arch Technologies
 
 - GitHub: [@libra-mtanveer316](https://github.com/libra-mtanveer316)
-- Repository: [Arch Technologies – Python Developer Internship (Month 2)](https://github.com/libra-mtanveer316/arch-technologies-python-developer-internship-month2)
-- 
+  
 ---
 
 *Part of my continuous learning journey in Python development and software engineering.*
